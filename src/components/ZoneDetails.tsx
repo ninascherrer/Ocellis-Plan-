@@ -14,6 +14,7 @@ export function ZoneDetails({ panelRef, espace, categorie, onClose, onFocus }: Z
   const [copied, setCopied] = useState(false);
   const infos = (espace.infos ?? []).filter((info) => info.trim() !== '');
   const conception = (espace.conception ?? []).filter((c) => c.texte.trim() !== '');
+  const regles = (espace.regles ?? []).filter((r) => r.trim() !== '');
 
   const copyLink = async () => {
     try {
@@ -67,6 +68,17 @@ export function ZoneDetails({ panelRef, espace, categorie, onClose, onFocus }: Z
           <ul className="details-infos">
             {infos.map((info, i) => (
               <li key={i}>{info}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {regles.length > 0 && (
+        <div className="details-infos-block">
+          <h3 className="label">Règles de vie</h3>
+          <ul className="details-infos details-regles">
+            {regles.map((r, i) => (
+              <li key={i}>{r}</li>
             ))}
           </ul>
         </div>

@@ -78,6 +78,11 @@
             "type": "string",
             "description": "Concept d'aménagement en quelques mots, affiché sous le nom (ex. « Calme et concentration, cocon »)."
           },
+          "regles": {
+            "type": "array",
+            "description": "Règles de vie de l'espace (micro-règles d'usage), affichées dans la fiche.",
+            "items": { "type": "string" }
+          },
           "conception": {
             "type": "array",
             "description": "Conception de l'espace par thème (acoustique, mobilier, matériaux, bas carbone, accessibilité, audiovisuel…).",

@@ -31,6 +31,8 @@ export interface Espace {
   concept?: string;
   /** Conception de l'espace, par thème : acoustique, mobilier, matériaux… */
   conception?: { theme: string; texte: string }[];
+  /** Règles de vie de l'espace (micro-règles d'usage partagées par l'équipe). */
+  regles?: string[];
   /** `true` tant que le nom, la fonction ou la catégorie n'ont pas été validés. */
   aConfirmer?: boolean;
   /** Contour cliquable, dans le repère du plan (pixels de l'image d'origine). */

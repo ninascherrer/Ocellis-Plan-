@@ -22,6 +22,7 @@ export function serializeConfig(config: PlanConfig): string {
         ...(e.conception?.some((c) => c.texte.trim())
           ? { conception: e.conception.filter((c) => c.texte.trim()).map(({ theme, texte }) => ({ theme, texte })) }
           : {}),
+        ...(e.regles?.some((r) => r.trim()) ? { regles: e.regles.map((r) => r.trim()).filter(Boolean) } : {}),
         aConfirmer: Boolean(e.aConfirmer),
         contour: e.contour.map(([x, y]) => [roundCoord(x), roundCoord(y)]),
       }),

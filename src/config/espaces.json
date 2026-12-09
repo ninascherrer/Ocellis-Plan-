@@ -33,6 +33,11 @@
         { "theme": "Bas carbone", "texte": "PET" },
         { "theme": "Audiovisuel", "texte": "Écran tactile de réemploi, visio" }
       ],
+      "regles": [
+        "Nous libérons dès que l'atelier est annulé ou terminé.",
+        "Mobilier sur roulettes remis en place, tableau nettoyé.",
+        "Nous éteignons en partant."
+      ],
       "aConfirmer": false,
       "contour": [
         [32, 3],
@@ -57,6 +62,11 @@
         { "theme": "Matériaux", "texte": "PET, stratifié, Orac" },
         { "theme": "Bas carbone", "texte": "PET, mobilier de réemploi, moquette Composyle" },
         { "theme": "Audiovisuel", "texte": "Écran et visio" }
+      ],
+      "regles": [
+        "Nous validons la salle 15 min avant l'heure, sinon elle est libérée.",
+        "Si ça déborde, nous prévenons l'équipe suivante.",
+        "Tableau nettoyé, chaises rangées."
       ],
       "aConfirmer": false,
       "contour": [
@@ -98,6 +108,11 @@
         { "theme": "Accessibilité", "texte": "Salle de repli" },
         { "theme": "Audiovisuel", "texte": "Écran et visio" }
       ],
+      "regles": [
+        "Appels et visios ici, pas au poste.",
+        "Nous libérons dès que l'appel est fini ou annulé.",
+        "Nous éteignons en partant."
+      ],
       "aConfirmer": false,
       "contour": [
         [350, 3],
@@ -122,6 +137,11 @@
         { "theme": "Matériaux", "texte": "Pierre Plume, PET" },
         { "theme": "Bas carbone", "texte": "Pierre Plume, PET" },
         { "theme": "Audiovisuel", "texte": "Low-tech" }
+      ],
+      "regles": [
+        "Silence : nous signalons notre statut sur Teams.",
+        "Téléphone en mode silencieux.",
+        "Sans réservation : nous laissons la place dès que nous avons terminé."
       ],
       "aConfirmer": false,
       "contour": [
@@ -151,6 +171,12 @@
         { "theme": "Bas carbone", "texte": "Moquette de réemploi de l'espace existant" },
         { "theme": "Accessibilité", "texte": "Marquage au sol autour du noyau central" }
       ],
+      "regles": [
+        "Nous varions postes et voisins selon l'activité.",
+        "Plus de 2 h d'absence : nous libérons le poste. Le soir, il est libre et propre.",
+        "Voix modérée. Visio et haut-parleur : cabine ou box.",
+        "Échanges informels et musique : au Bistro."
+      ],
       "aConfirmer": false,
       "contour": [
         [32, 66],
@@ -167,6 +193,12 @@
       "infos": [
         "2 places",
         "Usage : travail"
+      ],
+      "regles": [
+        "Nous varions postes et voisins selon l'activité.",
+        "Plus de 2 h d'absence : nous libérons le poste. Le soir, il est libre et propre.",
+        "Voix modérée. Visio et haut-parleur : cabine ou box.",
+        "Échanges informels et musique : au Bistro."
       ],
       "aConfirmer": false,
       "contour": [
@@ -209,6 +241,12 @@
         { "theme": "Bas carbone", "texte": "Moquette de réemploi de l'espace existant" },
         { "theme": "Accessibilité", "texte": "Marquage au sol autour du noyau central" }
       ],
+      "regles": [
+        "Nous varions postes et voisins selon l'activité.",
+        "Plus de 2 h d'absence : nous libérons le poste. Le soir, il est libre et propre.",
+        "Voix modérée. Visio et haut-parleur : cabine ou box.",
+        "Échanges informels et musique : au Bistro."
+      ],
       "aConfirmer": false,
       "contour": [
         [32, 343],
@@ -239,6 +277,12 @@
       "infos": [
         "1 place",
         "Usage : travail"
+      ],
+      "regles": [
+        "Nous varions postes et voisins selon l'activité.",
+        "Plus de 2 h d'absence : nous libérons le poste. Le soir, il est libre et propre.",
+        "Voix modérée. Visio et haut-parleur : cabine ou box.",
+        "Échanges informels et musique : au Bistro."
       ],
       "aConfirmer": false,
       "contour": [
@@ -335,6 +379,12 @@
       "infos": [
         "1 place",
         "Usage : travail"
+      ],
+      "regles": [
+        "Nous varions postes et voisins selon l'activité.",
+        "Plus de 2 h d'absence : nous libérons le poste. Le soir, il est libre et propre.",
+        "Voix modérée. Visio et haut-parleur : cabine ou box.",
+        "Échanges informels et musique : au Bistro."
       ],
       "aConfirmer": false,
       "contour": [
@@ -454,6 +504,10 @@
         { "theme": "Bas carbone", "texte": "Luminaires en plastique recyclé imprimé en 3D" },
         { "theme": "Audiovisuel", "texte": "Écran et visio" }
       ],
+      "regles": [
+        "Nous réservons avec « Client » dans l'objet : priorité aux réunions client.",
+        "Nous rangeons chaises, connectique et échantillons."
+      ],
       "aConfirmer": false,
       "contour": [
         [412, 97],
@@ -468,6 +522,10 @@
       "categorie": "services",
       "description": "Vestiaires, à l'entrée du Comptoir.",
       "infos": [],
+      "regles": [
+        "Nous déposons notre veste le matin au porte-manteau ou dans la penderie.",
+        "Nous ne laissons aucun objet personnel au poste en fin de journée."
+      ],
       "aConfirmer": false,
       "contour": [
         [431, 226],
@@ -492,6 +550,12 @@
         { "theme": "Bas carbone", "texte": "Certains meubles en matière recyclée" },
         { "theme": "Audiovisuel", "texte": "Écran et enceinte audio" }
       ],
+      "regles": [
+        "Discussions et musique : ici, loin des postes.",
+        "Chacun sa vaisselle. Nous sommes responsables de nos visiteurs.",
+        "Le dernier lance le lave-vaisselle, le premier arrivé le vide.",
+        "Frigo : rien au-delà du déjeuner du jour, ni aliment odorant."
+      ],
       "aConfirmer": false,
       "contour": [
         [386, 336],
@@ -511,6 +575,10 @@
       "categorie": "services",
       "description": "Vestiaire et bagagerie, le long du linéaire de l'espace de vie.",
       "infos": [],
+      "regles": [
+        "Nous déposons notre veste le matin au porte-manteau ou dans la penderie.",
+        "Nous ne laissons aucun objet personnel au poste en fin de journée."
+      ],
       "aConfirmer": false,
       "contour": [
         [351, 332],
@@ -558,6 +626,12 @@
         { "theme": "Bas carbone", "texte": "Acoustique en coton recyclé, plateaux Tizu recyclés, piètements de réemploi" },
         { "theme": "Accessibilité", "texte": "Bureau réglable en hauteur" }
       ],
+      "regles": [
+        "Nous réservons à la demi-journée.",
+        "Réservation annulée ou terminée : nous libérons le bureau.",
+        "Journée de visios : nous réservons un bureau fermé et libérons notre poste.",
+        "Nous le laissons propre, sans effet personnel."
+      ],
       "aConfirmer": false,
       "contour": [
         [54, 451],
@@ -583,6 +657,12 @@
         { "theme": "Bas carbone", "texte": "Acoustique en coton recyclé, plateaux Tizu recyclés, piètements de réemploi" },
         { "theme": "Accessibilité", "texte": "Bureau réglable en hauteur" }
       ],
+      "regles": [
+        "Nous réservons à la demi-journée.",
+        "Réservation annulée ou terminée : nous libérons le bureau.",
+        "Journée de visios : nous réservons un bureau fermé et libérons notre poste.",
+        "Nous le laissons propre, sans effet personnel."
+      ],
       "aConfirmer": false,
       "contour": [
         [94, 451],
@@ -605,6 +685,10 @@
         { "theme": "Technique", "texte": "Plafond organique" },
         { "theme": "Mobilier", "texte": "Table à double hauteur" },
         { "theme": "Audiovisuel", "texte": "Écran" }
+      ],
+      "regles": [
+        "Nous réservons pour travailler à plusieurs, pas pour travailler seuls.",
+        "Salle propre, équipements éteints en partant."
       ],
       "aConfirmer": false,
       "contour": [
@@ -651,6 +735,12 @@
       "description": "Local copie et fournitures de bureau : imprimante, armoires hautes et papier.",
       "infos": [
         "Usage : support"
+      ],
+      "regles": [
+        "Bac de papier vide : nous le remplissons.",
+        "Nous limitons papier et énergie.",
+        "Nous trions nos déchets.",
+        "Dysfonctionnement : nous alertons."
       ],
       "aConfirmer": false,
       "contour": [
