@@ -220,9 +220,12 @@ export default function App() {
   const mesure2d = () => {
     const m = getInsets();
     const v = panZoom.view;
+    // Barres toujours utilisables : le plan peut glisser jusqu'à ce que son bord atteigne le
+    // milieu de la zone libre (une demi-zone de marge de chaque côté), quel que soit le zoom.
     const axe = (debutLibre: number, libre: number, taille: number, origine: number) => {
-      const course = taille - libre;
-      return { course, debutLibre, t: course > 1 ? (debutLibre - origine) / course : 0.5, part: Math.min(1, libre / Math.max(taille, 1)) };
+      const course = Math.max(taille, 1);
+      const debut = origine - libre / 2;
+      return { course, debutLibre, libre, t: (debutLibre - debut) / course, part: libre / (course + libre) };
     };
     return {
       x: axe(m.left, size.width - m.left - m.right, plan.largeur * v.k, v.x),
@@ -231,8 +234,7 @@ export default function App() {
   };
   const positionner2d = (axe: 'x' | 'y', t: number) => {
     const m = mesure2d()[axe];
-    if (m.course <= 1) return;
-    animateTo({ ...panZoom.view, [axe]: m.debutLibre - t * m.course }, 0);
+    animateTo({ ...panZoom.view, [axe]: m.debutLibre - t * m.course + m.libre / 2 }, 0);
   };
   useEffect(() => {
     if (is3d || !size.height) return;

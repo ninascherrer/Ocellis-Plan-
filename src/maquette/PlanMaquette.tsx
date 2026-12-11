@@ -234,11 +234,14 @@ export default function PlanMaquette({
       const poly = enveloppeConvexe(coins);
       const { x, y, lw, lh } = zoneLibre();
       const axe = (k: 0 | 1, centre: number, libre: number, autreCentre: number, autreLibre: number) => {
-        const [debut, fin] = etendueDansBande(poly, k, autreCentre - autreLibre / 2, autreCentre + autreLibre / 2);
-        const taille = Math.max(fin - debut, 1);
-        const course = taille - libre;
+        const [d0, fin] = etendueDansBande(poly, k, autreCentre - autreLibre / 2, autreCentre + autreLibre / 2);
+        const taille = Math.max(fin - d0, 1);
+        // Barres toujours utilisables, quel que soit le zoom : le plan peut glisser jusqu'à ce que
+        // son bord atteigne le milieu de la zone libre (une demi-zone de marge de chaque côté).
+        const debut = d0 - libre / 2;
+        const course = taille;
         const bord = centre - libre / 2;
-        return { debut, course, bord, t: course > 1 ? (bord - debut) / course : 0.5, part: Math.min(1, libre / taille) };
+        return { debut, course, bord, t: (bord - debut) / course, part: libre / (taille + libre) };
       };
       return { x: axe(0, x, lw, y, lh), y: axe(1, y, lh, x, lw) };
     },
@@ -684,7 +687,7 @@ export default function PlanMaquette({
       positionner: (axe, t) => {
         const s = etat.current;
         const md = mesureDefilement(s);
-        if (!md || md[axe].course <= 1) return; // plateau entièrement visible sur cet axe
+        if (!md) return;
         const m = md[axe];
         const d = m.bord - t * m.course - m.debut;
         anim.current = null;
