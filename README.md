@@ -224,7 +224,7 @@ mobilier sont inchangés.
 Principaux espaces : NOVA (salle créativité, 5 places), ECHO (salle de réunion,
 4), HALO (salle visio, 3), OREE (salle silence, 5), OCELLE (salle de réunion
 client, 10), OSMOSE (salle projet, 8), O'1 et O'2 (OFAD, 1 et 2), deux Bench
-(12 et 6), Vue sur CDG (2), deux Touchdown, Box A/B/C et Salle Quatro (box),
+(12 et 6), Bureau vue sur rue (2), deux Touchdown, Box A/B/C et Salle Quatro (box),
 Matériauthèque, **Le Loby** (entrée, 10 places) et **Bistro** (espace de vie,
 28 places). Box A, B et C gardent ces noms pour les distinguer (le plan les
 appelle « Box »).

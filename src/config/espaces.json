@@ -187,9 +187,9 @@
     },
     {
       "id": "espace-06",
-      "nom": "Vue sur CDG",
+      "nom": "Bureau vue sur rue",
       "categorie": "travail",
-      "description": "Bureau vue sur rue.",
+      "description": "Postes de travail.",
       "infos": [
         "2 places",
         "Usage : travail"
