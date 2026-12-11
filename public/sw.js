@@ -29,8 +29,10 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
+    // `no-cache` : la page est revalidée auprès du serveur à chaque ouverture, sans attendre
+    // l'expiration du cache du navigateur (10 min sur GitHub Pages).
     e.respondWith(
-      fetch(req)
+      fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' })
         .then((r) => {
           if (r.ok) {
             const copie = r.clone();
