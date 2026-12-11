@@ -50,7 +50,7 @@
       "id": "espace-02",
       "nom": "ÉCHO",
       "categorie": "reunion",
-      "description": "Salle de réunion de 4 personnes.",
+      "description": "Salle de réunion.",
       "infos": [
         "4 places",
         "Usage : réunion"
@@ -80,7 +80,7 @@
       "id": "escalier-haut",
       "nom": "Escalier (haut du plan)",
       "categorie": "circulations",
-      "description": "Escalier représenté en haut du plan.",
+      "description": "Escalier.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -94,7 +94,7 @@
       "id": "espace-03",
       "nom": "HALO",
       "categorie": "reunion",
-      "description": "Salle visio de 3 personnes.",
+      "description": "Salle visio.",
       "infos": [
         "3 places",
         "Usage : réunion"
@@ -125,7 +125,7 @@
       "id": "espace-04",
       "nom": "OREE",
       "categorie": "travail",
-      "description": "Salle silence, pour le travail concentré.",
+      "description": "Salle silence.",
       "infos": [
         "5 places",
         "Usage : travail"
@@ -159,7 +159,7 @@
       "id": "espace-05",
       "nom": "Bench",
       "categorie": "travail",
-      "description": "Bench (espace de travail ouvert) : deux grandes tables de six postes.",
+      "description": "Espace de travail ouvert.",
       "infos": [
         "12 places",
         "Usage : travail"
@@ -189,7 +189,7 @@
       "id": "espace-06",
       "nom": "Vue sur CDG",
       "categorie": "travail",
-      "description": "Deux postes de travail face à la façade, avec vue sur CDG.",
+      "description": "Postes de travail.",
       "infos": [
         "2 places",
         "Usage : travail"
@@ -212,7 +212,7 @@
       "id": "espace-07",
       "nom": "Salle Quatro",
       "categorie": "collaboratif",
-      "description": "Salle Quatro : box fermé pour une réunion à quatre.",
+      "description": "Salle de réunion.",
       "infos": [
         "4 places",
         "Usage : réunion"
@@ -229,7 +229,7 @@
       "id": "espace-08",
       "nom": "Bench",
       "categorie": "travail",
-      "description": "Bench (espace de travail ouvert) : îlot de six postes en vis-à-vis.",
+      "description": "Espace de travail ouvert.",
       "infos": [
         "6 places",
         "Usage : travail"
@@ -259,7 +259,7 @@
       "id": "casiers-01",
       "nom": "Casiers (12)",
       "categorie": "services",
-      "description": "12 casiers indiqués au plan.",
+      "description": "Casiers.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -273,7 +273,7 @@
       "id": "espace-09",
       "nom": "Touchdown",
       "categorie": "travail",
-      "description": "Poste touchdown pour une personne, sous les casiers.",
+      "description": "Poste touchdown.",
       "infos": [
         "1 place",
         "Usage : travail"
@@ -296,7 +296,7 @@
       "id": "espace-10",
       "nom": "Box A",
       "categorie": "collaboratif",
-      "description": "Box avec poufs et assises.",
+      "description": "Box de réunion.",
       "infos": [
         "3 places",
         "Usage : réunion"
@@ -313,7 +313,7 @@
       "id": "espace-11",
       "nom": "Box B",
       "categorie": "collaboratif",
-      "description": "Box : alcôve Nowystyl (modèle SPIX), banquettes face à face et table, même configuration que la Box C.",
+      "description": "Box de réunion.",
       "infos": [
         "4 places",
         "Usage : réunion"
@@ -330,7 +330,7 @@
       "id": "casiers-02",
       "nom": "Casiers (12)",
       "categorie": "services",
-      "description": "12 casiers indiqués au plan.",
+      "description": "Casiers.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -344,7 +344,7 @@
       "id": "casiers-03",
       "nom": "Casiers (12)",
       "categorie": "services",
-      "description": "12 casiers indiqués au plan.",
+      "description": "Casiers.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -358,7 +358,7 @@
       "id": "spix",
       "nom": "Box C",
       "categorie": "collaboratif",
-      "description": "Box : alcôve Nowystyl (modèle SPIX), banquettes face à face et table.",
+      "description": "Box de réunion.",
       "infos": [
         "4 places",
         "Usage : réunion"
@@ -375,7 +375,7 @@
       "id": "espace-12",
       "nom": "Touchdown",
       "categorie": "travail",
-      "description": "Poste touchdown pour une personne : alcôve Nowystyl (modèle SPIX) version une place, même style que la Box C.",
+      "description": "Poste touchdown.",
       "infos": [
         "1 place",
         "Usage : travail"
@@ -398,7 +398,7 @@
       "id": "casiers-04",
       "nom": "Casiers (8)",
       "categorie": "services",
-      "description": "8 casiers indiqués au plan.",
+      "description": "Casiers.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -412,7 +412,7 @@
       "id": "ascenseurs",
       "nom": "Ascenseurs",
       "categorie": "circulations",
-      "description": "Ascenseurs (symbole d'accessibilité au plan) et leur palier.",
+      "description": "Ascenseurs et palier.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -432,7 +432,7 @@
       "id": "escalier-central",
       "nom": "Escalier central",
       "categorie": "circulations",
-      "description": "Cage d'escalier avec un ascenseur en son centre (symbole d'accessibilité au plan).",
+      "description": "Escalier.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -446,7 +446,7 @@
       "id": "serveur",
       "nom": "Serveur",
       "categorie": "services",
-      "description": "Local serveur (baie de brassage). Accès réservé.",
+      "description": "Local serveur, accès réservé.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -460,7 +460,7 @@
       "id": "materiautheque",
       "nom": "Matériauthèque",
       "categorie": "collaboratif",
-      "description": "Matériauthèque : espace de présentation des matériaux, entre l'étagère de consultation et la salle OCELLE, bibliothèque comprise.",
+      "description": "Espace de présentation des matériaux.",
       "infos": [
         "Usage : présentation"
       ],
@@ -491,7 +491,7 @@
       "id": "espace-13",
       "nom": "OCELLE",
       "categorie": "reunion",
-      "description": "Salle de réunion client, ouverte sur la matériauthèque : réunions et présentation des matériaux.",
+      "description": "Salle de réunion client.",
       "infos": [
         "6 places en réunion, jusqu'à 10 personnes",
         "Usage : réunion client"
@@ -520,7 +520,7 @@
       "id": "vestiaires",
       "nom": "Vestiaires",
       "categorie": "services",
-      "description": "Vestiaires, à l'entrée du Comptoir.",
+      "description": "Vestiaires.",
       "infos": [],
       "regles": [
         "Nous déposons notre veste le matin au porte-manteau ou dans la penderie.",
@@ -538,7 +538,7 @@
       "id": "espace-14",
       "nom": "Bistro",
       "categorie": "convivialite",
-      "description": "Espace de vie : linéaire café (fontaine, cave à vins, micro-ondes, réfrigérateurs), mange-debout, banquettes et grande table de huit places ; écran avec Yealink.",
+      "description": "Cafétéria et work café.",
       "infos": [
         "28 places",
         "Usage : espace de vie, détente, tisanerie"
@@ -573,7 +573,7 @@
       "id": "bagagerie",
       "nom": "Vestiaire / bagagerie",
       "categorie": "services",
-      "description": "Vestiaire et bagagerie, le long du linéaire de l'espace de vie.",
+      "description": "Vestiaire et bagagerie.",
       "infos": [],
       "regles": [
         "Nous déposons notre veste le matin au porte-manteau ou dans la penderie.",
@@ -591,7 +591,7 @@
       "id": "espace-15",
       "nom": "Le Loby",
       "categorie": "convivialite",
-      "description": "Entrée et accueil : îlot café avec tabourets hauts, banquette courbe, tables rondes et fauteuils.",
+      "description": "Entrée et accueil.",
       "infos": [
         "10 places",
         "Usage : accueil"
@@ -675,7 +675,7 @@
       "id": "espace-18",
       "nom": "OSMOSE",
       "categorie": "reunion",
-      "description": "Salle projet : table de réunion et deux postures (assis à la table ovale, debout à la table haute) ; écran avec Yealink.",
+      "description": "Salle projet.",
       "infos": [
         "8 places",
         "Usage : réunion"
@@ -702,7 +702,7 @@
       "id": "sanitaires-hommes",
       "nom": "Sanitaires hommes",
       "categorie": "services",
-      "description": "Sanitaires hommes, dont un WC accessible (symbole d'accessibilité au plan).",
+      "description": "Sanitaires hommes.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -718,7 +718,7 @@
       "id": "menage",
       "nom": "Ménage",
       "categorie": "services",
-      "description": "Local ménage (local technique).",
+      "description": "Local ménage.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -732,7 +732,7 @@
       "id": "espace-19",
       "nom": "Copie",
       "categorie": "services",
-      "description": "Local copie et fournitures de bureau : imprimante, armoires hautes et papier.",
+      "description": "Impression et fournitures.",
       "infos": [
         "Usage : support"
       ],
@@ -754,7 +754,7 @@
       "id": "sanitaires-femmes",
       "nom": "Sanitaires femmes",
       "categorie": "services",
-      "description": "Sanitaires femmes, dont un WC accessible (symbole d'accessibilité au plan).",
+      "description": "Sanitaires femmes.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
@@ -770,7 +770,7 @@
       "id": "terrasse",
       "nom": "Terrasse",
       "categorie": "convivialite",
-      "description": "Au plan : espace extérieur avec platelage, jardinière plantée et quatre fauteuils.",
+      "description": "Terrasse extérieure.",
       "infos": [],
       "aConfirmer": true,
       "contour": [
@@ -787,7 +787,7 @@
       "id": "circulations",
       "nom": "Circulations",
       "categorie": "circulations",
-      "description": "Couloirs desservant les espaces du plateau.",
+      "description": "Couloirs.",
       "infos": [],
       "aConfirmer": false,
       "contour": [
