@@ -1,6 +1,6 @@
 import { useState, type CSSProperties, type RefObject } from 'react';
 import type { Categorie, Espace } from '../types';
-import { CloseIcon, LinkIcon, TargetIcon } from './Icons';
+import { CheckIcon, CloseIcon, InfoIcon, LinkIcon, TargetIcon, UsersIcon } from './Icons';
 
 interface ZoneDetailsProps {
   panelRef: RefObject<HTMLElement | null>;
@@ -63,30 +63,49 @@ export function ZoneDetails({ panelRef, espace, categorie, onClose, onFocus }: Z
       {espace.description && <p className="details-description">{espace.description}</p>}
 
       {infos.length > 0 && (
-        <div className="details-infos-block">
-          <h3 className="label">Infos pratiques</h3>
-          <ul className="details-infos">
-            {infos.map((info, i) => (
-              <li key={i}>{info}</li>
-            ))}
-          </ul>
-        </div>
+        <ul className="details-chips" aria-label="Infos pratiques">
+          {infos.map((info, i) => {
+            const [cle, ...reste] = info.split(' : ');
+            const places = /\bplaces?\b/i.test(info);
+            return (
+              <li key={i} className="details-chip">
+                {places ? <UsersIcon width={15} height={15} /> : <InfoIcon width={15} height={15} />}
+                {reste.length ? (
+                  <span>
+                    <span className="details-chip-cle">{cle}</span> {reste.join(' : ')}
+                  </span>
+                ) : (
+                  <span>{info}</span>
+                )}
+              </li>
+            );
+          })}
+        </ul>
       )}
 
       {regles.length > 0 && (
-        <div className="details-infos-block">
-          <h3 className="label">Règles de vie</h3>
-          <ul className="details-infos details-regles">
+        <section className="details-section details-regles" aria-labelledby="details-regles-titre">
+          <h3 id="details-regles-titre" className="details-section-titre">
+            Règles de vie
+          </h3>
+          <ul>
             {regles.map((r, i) => (
-              <li key={i}>{r}</li>
+              <li key={i}>
+                <span className="details-regle-puce" aria-hidden="true">
+                  <CheckIcon width={12} height={12} />
+                </span>
+                {r}
+              </li>
             ))}
           </ul>
-        </div>
+        </section>
       )}
 
       {conception.length > 0 && (
-        <div className="details-infos-block">
-          <h3 className="label">Conception</h3>
+        <section className="details-section" aria-labelledby="details-conception-titre">
+          <h3 id="details-conception-titre" className="details-section-titre">
+            Conception
+          </h3>
           <dl className="details-conception">
             {conception.map((c, i) => (
               <div key={i}>
@@ -95,7 +114,7 @@ export function ZoneDetails({ panelRef, espace, categorie, onClose, onFocus }: Z
               </div>
             ))}
           </dl>
-        </div>
+        </section>
       )}
 
       <div className="details-actions">

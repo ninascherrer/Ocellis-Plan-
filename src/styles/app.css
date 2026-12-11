@@ -1239,6 +1239,9 @@ kbd {
   align-items: center;
   gap: var(--sp-2);
   margin: 0;
+  padding: 4px 10px 4px 8px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--cat-color, var(--brand)) 12%, var(--surface));
   font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: var(--tracking-label);
@@ -1294,58 +1297,147 @@ kbd {
   color: var(--ink-2);
 }
 
-.details-conception {
+.details-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: var(--sp-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.details-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px 6px 10px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--cat-color, var(--brand)) 10%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--cat-color, var(--brand)) 22%, transparent);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.details-chip svg {
+  flex: none;
+  color: color-mix(in srgb, var(--cat-color, var(--brand)) 80%, var(--ink));
+}
+
+.details-chip-cle {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+
+.details-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.details-section-titre {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
   margin: 0;
-  border-top: 1px solid var(--line);
+  font-family: var(--font-title);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.details-section-titre::before {
+  content: '';
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--cat-color, var(--brand));
+}
+
+/* Règles de vie : encart teinté à la couleur de la catégorie */
+.details-regles ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin: 0;
+  padding: var(--sp-4);
+  list-style: none;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--cat-color, var(--brand)) 7%, var(--surface-sunken));
+}
+
+.details-regles li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: var(--sp-3);
+  align-items: start;
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.details-regle-puce {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--cat-color, var(--brand));
+  color: #fff;
+}
+
+.details-regle-puce svg {
+  stroke-width: 2.6;
+}
+
+/* Conception : petites tuiles thème / réponse */
+.details-conception > div:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.details-conception {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-2);
+  margin: 0;
 }
 
 .details-conception > div {
-  display: grid;
-  grid-template-columns: 108px 1fr;
-  gap: var(--sp-3);
-  padding: var(--sp-2) 0;
-  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
 }
 
 .details-conception dt {
-  font-size: var(--fs-xs);
+  font-size: var(--fs-label);
   font-weight: 600;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
   color: var(--ink-3);
-  padding-top: 2px;
 }
 
 .details-conception dd {
   margin: 0;
   min-width: 0;
   font-size: var(--fs-md);
-  line-height: 1.45;
-}
-
-.details-infos-block {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  margin-top: var(--sp-2);
-}
-
-.details-infos {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--line);
-}
-
-.details-infos li {
-  padding: var(--sp-2) 0;
-  border-bottom: 1px solid var(--line);
-  font-size: var(--fs-md);
+  line-height: 1.4;
+  color: var(--ink);
 }
 
 .details-actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--sp-2);
-  margin-top: var(--sp-3);
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--line);
 }
 
 /* =====================================================================
